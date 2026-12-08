@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "QtStockTicker"
 version = "3.0.0"
 description = "Stock Ticker - real-time stock price display using PySide6"
-requires-python = ">=3.11,<3.13"
+requires-python = ">=3.11.5,<3.13"
 dependencies = [
     "PySide6==6.6.1",
     "requests>=2.32.0",
